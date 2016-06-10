@@ -1,1 +1,1 @@
-Welcome to the WeaveJS wiki!
+[[Uncategorized info]]
