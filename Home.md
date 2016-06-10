@@ -1,3 +1,3 @@
 Weave code wiki
 
-[Uncategorized info]
+[[Uncategorized info]]
