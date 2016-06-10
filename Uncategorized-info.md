@@ -1,3 +1,3 @@
-* If function `X()` requires the result of `Y.Z()` and `Y` is a [[Linkable Object]], the result of calling `X()` is considered out of date when `Y` triggers callbacks and `X()` should be re-evaluated if the result is still needed.
+* If function `X()` requires the result of `Y.Z()` and `Y` is a [[Linkable Object]], the result of calling `X()` is considered out of date when `Y` triggers callbacks. `X()` should be re-evaluated if the result is still needed.
 * A core concept in Weave is that we want to anticipate developer mistakes and make it do the right thing regardless of whether or not they follow best practices.  The only thing we can trust developers of [[Linkable Object]]s to do is to trigger callbacks when something changes.
 * It's best to make it difficult for developers to do things wrong.  Avoid requiring boilerplate code as it is just one more thing that could go wrong.
